@@ -1,0 +1,7 @@
+C:\Users\08_1DAW_Alum\Documents\RaulBueno_Pueba-UD4-ED\unit-testing-using-nunit\PrimeService.Tests\bin\Debug\net9.0\.msCoverageSourceRootsMapping_PrimeService.Tests
+C:\Users\08_1DAW_Alum\Documents\RaulBueno_Pueba-UD4-ED\unit-testing-using-nunit\PrimeService.Tests\bin\Debug\net9.0\CoverletSourceRootsMapping_PrimeService.Tests
+C:\Users\08_1DAW_Alum\Documents\RaulBueno_Pueba-UD4-ED\unit-testing-using-nunit\PrimeService.Tests\obj\Debug\net9.0\PrimeService.Tests.csproj.AssemblyReference.cache
+C:\Users\08_1DAW_Alum\Documents\RaulBueno_Pueba-UD4-ED\unit-testing-using-nunit\PrimeService.Tests\obj\Debug\net9.0\PrimeService.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\08_1DAW_Alum\Documents\RaulBueno_Pueba-UD4-ED\unit-testing-using-nunit\PrimeService.Tests\obj\Debug\net9.0\PrimeService.Tests.AssemblyInfoInputs.cache
+C:\Users\08_1DAW_Alum\Documents\RaulBueno_Pueba-UD4-ED\unit-testing-using-nunit\PrimeService.Tests\obj\Debug\net9.0\PrimeService.Tests.AssemblyInfo.cs
+C:\Users\08_1DAW_Alum\Documents\RaulBueno_Pueba-UD4-ED\unit-testing-using-nunit\PrimeService.Tests\obj\Debug\net9.0\PrimeService.Tests.csproj.CoreCompileInputs.cache

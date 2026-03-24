@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\08_1DAW_Alum\\Documents\\RaulBueno_Pueba-UD4-ED\\unit-testing-using-nunit\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B98DC33-9739-4956-98B5-00621EA6FB8C}|PrimeService.Tests\\PrimeService.Tests.csproj|c:\\users\\08_1daw_alum\\documents\\raulbueno_pueba-ud4-ed\\unit-testing-using-nunit\\primeservice.tests\\primeservice_isprimeshould.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B98DC33-9739-4956-98B5-00621EA6FB8C}|PrimeService.Tests\\PrimeService.Tests.csproj|solutionrelative:primeservice.tests\\primeservice_isprimeshould.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3689848-D6F6-45BE-8A02-F26582422410}|PrimeService\\PrimeService.csproj|c:\\users\\08_1daw_alum\\documents\\raulbueno_pueba-ud4-ed\\unit-testing-using-nunit\\primeservice\\primeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3689848-D6F6-45BE-8A02-F26582422410}|PrimeService\\PrimeService.csproj|solutionrelative:primeservice\\primeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PrimeService.cs",
+              "DocumentMoniker": "C:\\Users\\08_1DAW_Alum\\Documents\\RaulBueno_Pueba-UD4-ED\\unit-testing-using-nunit\\PrimeService\\PrimeService.cs",
+              "RelativeDocumentMoniker": "PrimeService\\PrimeService.cs",
+              "ToolTip": "C:\\Users\\08_1DAW_Alum\\Documents\\RaulBueno_Pueba-UD4-ED\\unit-testing-using-nunit\\PrimeService\\PrimeService.cs",
+              "RelativeToolTip": "PrimeService\\PrimeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T08:31:28.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PrimeService_IsPrimeShould.cs",
+              "DocumentMoniker": "C:\\Users\\08_1DAW_Alum\\Documents\\RaulBueno_Pueba-UD4-ED\\unit-testing-using-nunit\\PrimeService.Tests\\PrimeService_IsPrimeShould.cs",
+              "RelativeDocumentMoniker": "PrimeService.Tests\\PrimeService_IsPrimeShould.cs",
+              "ToolTip": "C:\\Users\\08_1DAW_Alum\\Documents\\RaulBueno_Pueba-UD4-ED\\unit-testing-using-nunit\\PrimeService.Tests\\PrimeService_IsPrimeShould.cs",
+              "RelativeToolTip": "PrimeService.Tests\\PrimeService_IsPrimeShould.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T08:31:27.154Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
